@@ -1,0 +1,18 @@
+.layout{
+    display: grid;
+    grid-template-columns: auto auto auto auto ;
+    row-gap: 30px;
+    column-gap: 35px;
+    justify-content: center;
+    padding-top: 10px;
+}
+#im{
+    width: 98vw;
+}
+.notfound{
+    height: 337px;
+    display: flex;
+    align-items: center;
+    font-weight: 800;
+    font-size: larger;
+}
